@@ -1,23 +1,37 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <meta name="facebook-domain-verification" content="cli0yblyyo87r80navkmegilu6ytnw" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Nathan Silva Araujo — Analista SAP Pleno, especialista em SAP SD, S/4HANA e BTP."
+      content="Consultoria especializada em SAP SD, S/4HANA, ABAP, BTP, integrações e soluções com inteligência artificial."
     />
     <meta name="theme-color" content="#07111f" />
-    <title>Nathan Silva Araujo | Analista SAP</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307111f'/%3E%3Ctext x='32' y='42' font-size='32' text-anchor='middle' fill='%236ee7b7' font-family='Arial'%3EN%3C/text%3E%3C/svg%3E" />
+    <meta property="og:title" content="Nathan Silva Araujo | Soluções SAP e além" />
+    <meta
+      property="og:description"
+      content="Consultoria em SAP SD, S/4HANA, ABAP, BTP, integrações e IA."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="foto-nathan-original.png" />
+    <title>Nathan Silva Araujo | Consultoria SAP & IA</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307111f'/%3E%3Cpath d='M17 45V19h7l16 17V19h7v26h-7L24 28v17z' fill='%236ee7b7'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Ir para o início">
-        <span class="brand-mark">N</span>
-        <span>nathansdev</span>
+        <span class="brand-mark">NS</span>
+        <span class="brand-name">Nathan Silva</span>
       </a>
 
       <button
@@ -27,257 +41,537 @@
         aria-expanded="false"
         aria-controls="site-nav"
       >
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#competencias">Competências</a>
-        <a href="#experiencia">Experiência</a>
+        <a href="#solucoes">Soluções</a>
         <a href="#projetos">Projetos</a>
-        <a href="#contato">Contato</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#processo">Processo</a>
+        <a class="nav-cta" href="#contato">Iniciar conversa</a>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="inicio">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Analista SAP Pleno · Belo Horizonte, MG</p>
-          <h1>Oi, eu sou o <span>Nathan!</span></h1>
-          <p class="hero-role">
-            Especialista em SAP SD, S/4HANA e BTP, com foco em processos
-            comerciais, integrações e soluções que geram valor real.
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span></span> Consultoria SAP & soluções inteligentes</p>
+            <h1>
+              Do processo ao código<br />
+              <em>Da complexidade à solução</em>
+            </h1>
+            <p class="hero-lead">
+              Especialista em SAP SD e BTP, com capacidade de desenvolver em
+              ABAP e integrar o SAP a soluções modernas, automações e
+              inteligência artificial.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contato">
+                Conversar sobre um projeto
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="button button-ghost" href="#projetos">Ver soluções</a>
+            </div>
+            <div class="hero-proof" aria-label="Principais especialidades">
+              <div>
+                <strong>SD</strong>
+                <span>Processos comerciais</span>
+              </div>
+              <div>
+                <strong>ABAP</strong>
+                <span>Desenvolvimento SAP</span>
+              </div>
+              <div>
+                <strong>BTP</strong>
+                <span>CPI, CAP & Clean Core</span>
+              </div>
+              <div>
+                <strong>IA</strong>
+                <span>Automações e integrações</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="profile-frame">
+              <img
+                src="foto-nathan-original.png"
+                alt="Nathan Silva Araujo"
+                width="480"
+                height="640"
+              />
+              <div class="profile-label">
+                <span class="status-dot"></span>
+                <div>
+                  <strong>Disponível para projetos</strong>
+                  <small>Belo Horizonte · Atendimento remoto</small>
+                </div>
+              </div>
+            </div>
+            <div class="floating-chip chip-sap">
+              <span>SAP</span>
+              <strong>SD · S/4HANA</strong>
+            </div>
+            <div class="floating-chip chip-ai">
+              <span>+ IA</span>
+              <strong>Automação inteligente</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-scroll">
+          <span></span>
+          Role para explorar
+        </div>
+      </section>
+
+      <section class="statement">
+        <div class="statement-inner reveal">
+          <p>
+            A tecnologia só faz sentido quando
+            <strong>resolve um problema real.</strong>
           </p>
-          <p class="hero-text">
-            Formado em Ciência da Computação, conecto conhecimento de negócio,
-            tecnologia SAP e desenvolvimento para transformar desafios em
-            processos mais simples, eficientes e confiáveis.
+          <div class="statement-tags">
+            <span>Visão de processo</span>
+            <span>Conhecimento técnico</span>
+            <span>Entrega prática</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="solucoes">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Como posso ajudar</p>
+          <h2>Do SAP ao que estiver além dele</h2>
+          <p>
+            Uma atuação que conecta regras de negócio, desenvolvimento,
+            integrações e inteligência artificial para entregar soluções
+            completas.
           </p>
-          <div class="hero-actions">
-            <a
-              class="button button-primary"
-              href="https://www.linkedin.com/in/nathan-silva-araujo/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Ver LinkedIn
-            </a>
-            <a class="button button-secondary" href="#projetos">
-              Conhecer projetos
-            </a>
+        </div>
+
+        <div class="solutions-tabs reveal" role="tablist" aria-label="Áreas de atuação">
+          <button class="solution-tab active" type="button" role="tab" aria-selected="true" data-tab="sap">
+            SAP
+          </button>
+          <button class="solution-tab" type="button" role="tab" aria-selected="false" data-tab="abap">
+            ABAP
+          </button>
+          <button class="solution-tab" type="button" role="tab" aria-selected="false" data-tab="ia">
+            IA, BTP & integrações
+          </button>
+        </div>
+
+        <div class="solution-panel active reveal" data-panel="sap">
+          <div class="solution-copy">
+            <p class="solution-kicker">01 · SAP SD & S/4HANA</p>
+            <h3>Processos comerciais que funcionam de ponta a ponta</h3>
+            <p>
+              Apoio em requisitos, configuração, análise de incidentes,
+              melhorias e evolução de processos de vendas, pedidos, entregas,
+              faturamento e integrações.
+            </p>
+            <ul>
+              <li>Análise de requisitos e processos</li>
+              <li>Suporte especializado em SAP SD</li>
+              <li>Melhorias e evolução de soluções</li>
+              <li>Investigação de incidentes complexos</li>
+            </ul>
           </div>
-          <div class="hero-meta" aria-label="Principais áreas">
-            <span>SAP SD</span>
-            <span>S/4HANA</span>
-            <span>BTP</span>
-            <span>ABAP</span>
+          <div class="solution-visual">
+            <div class="process-map">
+              <span>Pedido</span><i></i><span>Entrega</span><i></i><span>Faturamento</span>
+            </div>
+            <div class="solution-card">
+              <small>Visão de ponta a ponta</small>
+              <strong>Processo → Sistema → Resultado</strong>
+            </div>
           </div>
         </div>
 
-        <div class="profile-visual reveal">
-          <div class="profile-photo-wrap">
-            <img
-              class="profile-photo"
-              src="foto-nathan-original.png"
-              alt="Foto de Nathan Silva Araujo"
-              width="480"
-              height="640"
-            />
-            <span class="profile-status">
-              <i></i>
-              Disponível para conversas
-            </span>
+        <div class="solution-panel reveal" data-panel="abap">
+          <div class="solution-copy">
+            <p class="solution-kicker">02 · Desenvolvimento ABAP</p>
+            <h3>Código SAP quando a configuração não é suficiente</h3>
+            <p>
+              Desenvolvimento e análise técnica para criar extensões, melhorias
+              e automações que respeitam a arquitetura SAP e o contexto do
+              negócio.
+            </p>
+            <ul>
+              <li>Relatórios e extensões</li>
+              <li>Enhancements e interfaces</li>
+              <li>APIs e integrações</li>
+              <li>Melhorias de performance e manutenção</li>
+            </ul>
           </div>
-          <div class="profile-card">
-            <span>Formação</span>
-            <strong>Ciência da Computação</strong>
-            <span>Atuação</span>
-            <strong>Analista SAP Pleno</strong>
+          <div class="solution-visual code-visual">
+            <div class="code-window">
+              <div><i></i><i></i><i></i></div>
+              <code>
+                <span>METHOD</span> solve_problem.<br />
+                &nbsp;&nbsp;<b>analyze</b>( business_need ).<br />
+                &nbsp;&nbsp;<b>design</b>( clean_solution ).<br />
+                &nbsp;&nbsp;<b>deliver</b>( measurable_value ).<br />
+                <span>ENDMETHOD.</span>
+              </code>
+            </div>
+          </div>
+        </div>
+
+        <div class="solution-panel reveal" data-panel="ia">
+          <div class="solution-copy">
+            <p class="solution-kicker">03 · IA, BTP, CPI & CAP</p>
+            <h3>Soluções modernas com agilidade e segurança</h3>
+            <p>
+              Trabalho com SAP BTP seguindo as regras do Clean Core,
+              desenvolvendo integrações em CPI e aplicações e extensões em CAP.
+              A IA entra como acelerador da entrega, apoiando desenvolvimentos
+              mais ágeis, com segurança, boas práticas e validação humana.
+            </p>
+            <ul>
+              <li>Integrações em SAP CPI</li>
+              <li>Aplicações e extensões em SAP CAP</li>
+              <li>Arquitetura alinhada ao Clean Core</li>
+              <li>IA e Python para acelerar soluções</li>
+            </ul>
+          </div>
+          <div class="solution-visual ai-visual">
+            <div class="node node-center">IA</div>
+            <div class="node node-sap">SAP</div>
+            <div class="node node-api">API</div>
+            <div class="node node-data">Dados</div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="sobre">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Sobre mim</p>
-          <h2>Transformando processos em soluções.</h2>
-        </div>
-        <div class="about-grid">
-          <p class="about-intro reveal">
-            Sou analista SAP com visão de processo, tecnologia e negócio.
+      <section class="section projects-section" id="projetos">
+        <div class="section-heading heading-row reveal">
+          <div>
+            <p class="eyebrow">Projetos & experiências</p>
+            <h2>Ideias que saíram do papel</h2>
+          </div>
+          <p>
+            Projetos profissionais são apresentados de forma sanitizada,
+            preservando a confidencialidade das empresas e dos dados.
           </p>
-          <div class="about-copy reveal">
-            <p>
-              Minha experiência está concentrada em SAP SD, S/4HANA e BTP,
-              atuando em implementação, suporte especializado, melhorias,
-              integrações e análise de requisitos.
-            </p>
-            <p>
-              Também desenvolvo soluções pessoais em Python e inteligência
-              artificial, buscando unir o universo SAP com automações,
-              integrações modernas e experiências úteis para pessoas.
-            </p>
-          </div>
         </div>
-      </section>
 
-      <section class="section section-alt" id="competencias">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Competências</p>
-          <h2>Especialidades que sustentam minha atuação.</h2>
+        <div class="project-filters reveal" aria-label="Filtrar projetos">
+          <button class="project-filter active" type="button" data-filter="todos">Todos</button>
+          <button class="project-filter" type="button" data-filter="sap">SAP</button>
+          <button class="project-filter" type="button" data-filter="ia">IA & automação</button>
+          <button class="project-filter" type="button" data-filter="codigo">Código aberto</button>
         </div>
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <span>01</span>
-            <h3>SAP SD</h3>
-            <p>
-              Processos comerciais, pedidos, entregas, faturamento,
-              determinações e integração com áreas de negócio.
-            </p>
-          </article>
-          <article class="skill-card reveal">
-            <span>02</span>
-            <h3>S/4HANA</h3>
-            <p>
-              Visão completa dos processos, regras de negócio e evolução de
-              soluções em ambientes modernos SAP.
-            </p>
-          </article>
-          <article class="skill-card reveal">
-            <span>03</span>
-            <h3>SAP BTP</h3>
-            <p>
-              Integrações, extensões, aplicações e serviços para conectar
-              sistemas e acelerar novas soluções.
-            </p>
-          </article>
-          <article class="skill-card reveal">
-            <span>04</span>
-            <h3>ABAP & Python</h3>
-            <p>
-              Desenvolvimento, análise técnica, automações e criação de
-              ferramentas para apoiar processos e pessoas.
-            </p>
-          </article>
-        </div>
-      </section>
 
-      <section class="section" id="experiencia">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Experiência</p>
-          <h2>Uma trajetória construída em tecnologia.</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div>
-              <p class="timeline-date">Nov 2024 — atual</p>
-              <h3>Analista SAP Pleno</h3>
-              <p class="timeline-company">UAUnigleza · Belo Horizonte, MG</p>
-              <p>
-                Atuação em SAP SD, S/4HANA e BTP, com foco em processos
-                comerciais, suporte especializado e melhorias.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div>
-              <p class="timeline-date">Jun 2024 — Nov 2024</p>
-              <h3>Analista SAP SD</h3>
-              <p class="timeline-company">UAUnigleza · Belo Horizonte, MG</p>
-              <p>
-                Análise de processos, suporte à operação e evolução de
-                soluções no módulo SAP SD.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div>
-              <p class="timeline-date">Ago 2021 — Jun 2024</p>
-              <h3>Analista de Sistemas Júnior</h3>
-              <p class="timeline-company">Grupo Fênix · Belo Horizonte, MG</p>
-              <p>
-                Suporte, análise de incidentes, melhorias de sistemas e
-                implementação de soluções de TI.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div>
-              <p class="timeline-date">Jan 2020 — Ago 2021</p>
-              <h3>Técnico de Suporte em TI</h3>
-              <p class="timeline-company">Varejo das Tintas · Belo Horizonte, MG</p>
-              <p>
-                Atendimento técnico, suporte ao usuário e solução de
-                problemas em ambientes corporativos.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="projetos">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Projetos pessoais</p>
-          <h2>Onde tecnologia e curiosidade se encontram.</h2>
-        </div>
         <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-number">01</div>
-            <p class="project-type">IA + WhatsApp</p>
-            <h3>Chatbot com Claude</h3>
+          <article class="project-card featured reveal" data-category="sap">
+            <div class="project-top">
+              <span>Projeto profissional · SAP SD</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3>Melhorias em processos comerciais</h3>
             <p>
-              Chatbot no WhatsApp integrado à API da Anthropic, com propósito
-              específico, histórico por usuário e arquitetura em Python.
+              Análise de requisitos, investigação de incidentes e evolução de
+              soluções relacionadas ao ciclo comercial em ambientes SAP.
             </p>
-            <span class="project-status">Em desenvolvimento</span>
+            <div class="project-tech">
+              <span>SAP SD</span><span>S/4HANA</span><span>Processos</span>
+            </div>
+            <span class="project-note">Detalhes disponíveis em conversa</span>
           </article>
-          <article class="project-card reveal">
-            <div class="project-number">02</div>
-            <p class="project-type">SAP + BTP</p>
-            <h3>Integrações e extensões</h3>
+
+          <article class="project-card reveal" data-category="sap">
+            <div class="project-top">
+              <span>Projeto profissional · ABAP</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3>Extensões e desenvolvimento SAP</h3>
             <p>
-              Estudos sobre integrações, APIs e extensões para conectar
-              processos SAP a soluções modernas.
+              Soluções técnicas para necessidades que exigem código, interfaces
+              e extensões além das funcionalidades padrão.
             </p>
-            <span class="project-status">Em evolução</span>
+            <div class="project-tech">
+              <span>ABAP</span><span>Interfaces</span><span>Extensões</span>
+            </div>
+            <span class="project-note">Projeto sob confidencialidade</span>
           </article>
-          <article class="project-card reveal">
-            <div class="project-number">03</div>
-            <p class="project-type">Código aberto</p>
-            <h3>Repositórios públicos</h3>
+
+          <article class="project-card reveal" data-category="ia">
+            <div class="project-top">
+              <span>Projeto pessoal · IA</span>
+              <span class="project-index">03</span>
+            </div>
+            <h3>Chatbot com Claude e WhatsApp</h3>
             <p>
-              Projetos, estudos e experimentos de desenvolvimento disponíveis
-              no GitHub.
+              Assistente com propósito definido, histórico por usuário e
+              arquitetura em Python, integrado à API da Anthropic.
             </p>
+            <div class="project-tech">
+              <span>Python</span><span>Claude</span><span>WhatsApp</span>
+            </div>
+            <span class="project-note">Em evolução contínua</span>
+          </article>
+
+          <article class="project-card reveal" data-category="sap">
+            <div class="project-top">
+              <span>Experiência profissional · SAP BTP</span>
+              <span class="project-index">04</span>
+            </div>
+            <h3>Integrações & extensões SAP</h3>
+            <p>
+              Atuação em integrações e extensões no SAP BTP, seguindo os
+              princípios do Clean Core e desenvolvendo soluções em CPI e CAP.
+            </p>
+            <div class="project-tech">
+              <span>SAP BTP</span><span>CPI</span><span>CAP</span><span>Clean Core</span>
+            </div>
+            <span class="project-note">Experiência atual</span>
+          </article>
+
+          <article class="project-card reveal" data-category="codigo">
+            <div class="project-top">
+              <span>Código aberto · GitHub</span>
+              <span class="project-index">05</span>
+            </div>
+            <h3>Repositórios e experimentos</h3>
+            <p>
+              Projetos públicos, estudos de desenvolvimento e experimentos
+              técnicos disponíveis para consulta.
+            </p>
+            <div class="project-tech">
+              <span>Python</span><span>Web</span><span>IA</span>
+            </div>
             <a
               class="project-link"
               href="https://github.com/Neithan32"
               target="_blank"
               rel="noreferrer"
             >
-              Ver GitHub <span aria-hidden="true">↗</span>
+              Explorar GitHub <span>↗</span>
             </a>
           </article>
         </div>
       </section>
 
-      <section class="contact section" id="contato">
-        <div class="contact-inner reveal">
-          <p class="eyebrow">Contato</p>
-          <h2>Vamos conversar?</h2>
+      <section class="section experience-section" id="experiencia">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experiência</p>
+          <h2>Negócio, SAP e desenvolvimento na mesma conversa</h2>
+        </div>
+        <div class="experience-grid">
+          <div class="experience-summary reveal">
+            <p>
+              Minha trajetória combina suporte, análise de sistemas,
+              processos comerciais e desenvolvimento. Isso permite enxergar
+              além do erro técnico e entender o impacto no processo.
+            </p>
+            <div class="experience-points">
+              <div><strong>7+</strong><span>anos em tecnologia</span></div>
+              <div><strong>SD</strong><span>especialidade central</span></div>
+              <div><strong>BTP</strong><span>CPI, CAP & Clean Core</span></div>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="timeline-year">Atual</span>
+              <div>
+                <p>Nov 2024 — atual</p>
+                <h3>Analista SAP Pleno</h3>
+                <span>UAUnigleza · Belo Horizonte, MG</span>
+                <p>
+                  SAP SD, S/4HANA e BTP, com foco em processos comerciais,
+                  suporte especializado e melhorias.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-year">SD</span>
+              <div>
+                <p>Jun 2024 — Nov 2024</p>
+                <h3>Analista SAP SD</h3>
+                <span>UAUnigleza · Belo Horizonte, MG</span>
+                <p>
+                  Análise de processos, suporte à operação e evolução de
+                  soluções no módulo SAP SD.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-year">TI</span>
+              <div>
+                <p>Ago 2021 — Jun 2024</p>
+                <h3>Analista de Sistemas Júnior</h3>
+                <span>Grupo Fênix · Belo Horizonte, MG</span>
+                <p>
+                  Suporte, análise de incidentes, melhorias e implementação de
+                  soluções de tecnologia.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-year">TI</span>
+              <div>
+                <p>Jan 2020 — Ago 2021</p>
+                <h3>Técnico de suporte em TI</h3>
+                <span>Varejo das Tintas · Belo Horizonte, MG</span>
+                <p>
+                  Atendimento técnico, suporte ao usuário e solução de
+                  problemas em ambientes corporativos.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-year">Adm</span>
+              <div>
+                <p>Nov 2019 — Jan 2020</p>
+                <h3>Aprendiz assistente administrativo</h3>
+                <span>Varejo das Tintas · Belo Horizonte, MG</span>
+                <p>
+                  Apoio administrativo e início da trajetória em tecnologia e
+                  atendimento.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section formation-section" id="formacao">
+        <div class="section-heading heading-row reveal">
+          <div>
+            <p class="eyebrow">Formação & certificações</p>
+            <h2>Aprendizado contínuo aplicado ao trabalho</h2>
+          </div>
           <p>
-            Quer falar sobre SAP, integrações, desenvolvimento ou o projeto de
-            chatbot com IA?
+            Formação acadêmica e 13 certificações relacionadas a SAP,
+            BTP, integrações, desenvolvimento e inteligência artificial.
+          </p>
+        </div>
+
+        <div class="formation-grid">
+          <article class="formation-card degree-card reveal">
+            <span class="formation-label">Formação acadêmica</span>
+            <h3>Ciência da Computação</h3>
+            <p>Faculdade Pitágoras · Bacharelado</p>
+            <span class="formation-date">Jan 2018 — Jun 2022</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2026</span>
+            <h3>SAP BTP Integration – Fundamentals</h3>
+            <p>KA Solution · SAP Integration Suite & Clean Core</p>
+            <span class="formation-date">Jun 2026</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2026</span>
+            <h3>SAP BTP Integration Suite (CPI)</h3>
+            <p>Udemy · Integrações e Cloud Platform Integration</p>
+            <span class="formation-date">Fev 2026</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2025</span>
+            <h3>SAP BTP – S/4HANA na prática</h3>
+            <p>Lab2learn · BTP, SAP e S/4HANA</p>
+            <span class="formation-date">Dez 2025</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2025</span>
+            <h3>SAP NOW AI Tour Brazil</h3>
+            <p>SAP · Participação no evento e curso de conclusão</p>
+            <span class="formation-date">Ago 2025</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2025</span>
+            <h3>SAP BTP SAP Build Apps</h3>
+            <p>SAP · Desenvolvimento low-code e aplicações BTP</p>
+            <span class="formation-date">Ago 2025</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2026</span>
+            <h3>SAP Business Technology Platform</h3>
+            <p>Megawork · Plataforma, integração e aplicações SAP</p>
+            <span class="formation-date">Mar 2026</span>
+          </article>
+
+          <article class="formation-card reveal">
+            <span class="formation-label">Certificação · 2024</span>
+            <h3>ABAP para Funcionários SAP</h3>
+            <p>Udemy · Desenvolvimento ABAP</p>
+            <span class="formation-date">Dez 2024</span>
+          </article>
+        </div>
+
+        <a
+          class="formation-link reveal"
+          href="https://www.linkedin.com/in/nathan-silva-araujo/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Ver formação completa no LinkedIn <span>↗</span>
+        </a>
+      </section>
+
+      <section class="section process-section" id="processo">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Como trabalhamos</p>
+          <h2>Uma abordagem clara, da dúvida à entrega</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-step reveal">
+            <span>01</span>
+            <h3>Entender</h3>
+            <p>Mapear o problema, o processo e o impacto real no negócio.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>02</span>
+            <h3>Planejar</h3>
+            <p>Definir requisitos, possibilidades técnicas e melhor caminho.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>03</span>
+            <h3>Construir</h3>
+            <p>Desenvolver, configurar ou integrar com foco em qualidade.</p>
+          </article>
+          <article class="process-step reveal">
+            <span>04</span>
+            <h3>Validar</h3>
+            <p>Testar a solução, ajustar detalhes e acompanhar a entrega.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contato">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="contact-inner reveal">
+          <p class="eyebrow">Vamos conversar</p>
+          <h2>Tem um desafio que precisa virar solução?</h2>
+          <p>
+            Conte o cenário, o processo ou a dor atual. A primeira conversa
+            serve para entender o problema e definir o melhor próximo passo.
           </p>
           <div class="contact-actions">
             <a
               class="button button-primary"
+              href="https://wa.me/5531998183873?text=Ol%C3%A1%20Nathan!%20Gostaria%20de%20conversar%20sobre%20um%20projeto."
+              target="_blank"
+              rel="noreferrer"
+            >
+              Conversar no WhatsApp <span>↗</span>
+            </a>
+            <a
+              class="button button-ghost"
               href="https://www.linkedin.com/in/nathan-silva-araujo/"
               target="_blank"
               rel="noreferrer"
@@ -285,20 +579,28 @@
               Conectar no LinkedIn
             </a>
             <a
-              class="button button-secondary"
-              href="https://wa.me/5531998183873"
-              target="_blank"
-              rel="noreferrer"
+              class="button button-ghost"
+              href="mailto:nathan.s.araujo.cp@gmail.com"
             >
-              Conversar no WhatsApp
+              Enviar e-mail
             </a>
+          </div>
+          <div class="contact-meta">
+            <span>Belo Horizonte, MG</span>
+            <span>Atendimento remoto</span>
+            <span>SAP & soluções digitais</span>
+            <span>nathan.s.araujo.cp@gmail.com</span>
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>© <span id="year"></span> Nathan Silva Araujo.</p>
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">NS</span>
+        <span>Nathan Silva Araujo</span>
+      </a>
+      <p>Consultoria em SAP, ABAP, integrações e IA.</p>
       <a href="#inicio">Voltar ao topo ↑</a>
     </footer>
 
@@ -307,13 +609,10 @@
       href="https://wa.me/5531998183873"
       target="_blank"
       rel="noreferrer"
-      aria-label="Conversar com Nathan pelo WhatsApp"
-      title="Conversar pelo WhatsApp"
+      aria-label="Conversar pelo WhatsApp"
     >
       <svg viewBox="0 0 32 32" aria-hidden="true">
-        <path
-          d="M16.04 3.03A12.93 12.93 0 0 0 5.02 22.77L3.16 29.6l7-1.84A12.97 12.97 0 1 0 16.04 3.03Zm0 23.7a10.7 10.7 0 0 1-5.47-1.5l-.39-.23-4.16 1.1 1.11-4.05-.26-.41a10.72 10.72 0 1 1 9.17 5.09Zm5.88-8.02c-.32-.16-1.91-.94-2.21-1.05-.3-.11-.52-.16-.73.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68 0 1.59 1.16 3.12 1.32 3.34.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.03.13.62-.09 1.91-.78 2.18-1.53.27-.76.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"
-        />
+        <path d="M16.04 3.03A12.93 12.93 0 0 0 5.02 22.77L3.16 29.6l7-1.84A12.97 12.97 0 1 0 16.04 3.03Zm0 23.7a10.7 10.7 0 0 1-5.47-1.5l-.39-.23-4.16 1.1 1.11-4.05-.26-.41a10.72 10.72 0 1 1 9.17 5.09Zm5.88-8.02c-.32-.16-1.91-.94-2.21-1.05-.3-.11-.52-.16-.73.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68 0 1.59 1.16 3.12 1.32 3.34.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.03.13.62-.09 1.91-.78 2.18-1.53.27-.76.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z" />
       </svg>
     </a>
 
