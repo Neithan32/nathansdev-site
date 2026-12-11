@@ -111,6 +111,11 @@ a {
   font-size: 1.02rem;
 }
 
+.mobile-nav-link,
+.mobile-layout {
+  display: none;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
@@ -1169,11 +1174,17 @@ footer p {
   margin: 0;
 }
 
-.whatsapp-button {
+.floating-actions {
   position: fixed;
   z-index: 90;
   right: 24px;
   bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.floating-button {
   display: grid;
   width: 58px;
   height: 58px;
@@ -1185,15 +1196,31 @@ footer p {
   transition: transform 0.2s ease;
 }
 
-.whatsapp-button:hover,
-.whatsapp-button:focus-visible {
+.floating-button:hover,
+.floating-button:focus-visible {
   transform: translateY(-4px) scale(1.04);
 }
 
-.whatsapp-button svg {
+.floating-button svg {
   width: 34px;
   height: 34px;
   fill: #fff;
+}
+
+.linkedin-button {
+  border-color: rgba(255, 255, 255, 0.55);
+  background: #0a66c2;
+  box-shadow: 0 10px 30px rgba(10, 102, 194, 0.34);
+}
+
+.linkedin-button svg {
+  width: 27px;
+  height: 27px;
+}
+
+.whatsapp-button {
+  background: #25d366;
+  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.34);
 }
 
 .reveal {
@@ -1205,6 +1232,239 @@ footer p {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+.mobile-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.mobile-shortcuts a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.022);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.mobile-shortcuts span {
+  color: var(--accent);
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.68rem;
+}
+
+.mobile-accordion {
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 72px;
+}
+
+.mobile-accordion:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.mobile-accordion details {
+  width: 100%;
+}
+
+.mobile-accordion summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 16px;
+  padding: 23px 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.mobile-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-accordion summary span {
+  grid-column: 1;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mobile-accordion summary strong {
+  grid-column: 1;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.18rem;
+}
+
+.mobile-accordion summary i {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+  color: var(--accent);
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 1.45rem;
+  font-style: normal;
+  transition: transform 0.2s ease;
+}
+
+.mobile-accordion details[open] summary i {
+  transform: rotate(45deg);
+}
+
+.mobile-accordion-body {
+  display: grid;
+  gap: 12px;
+  padding: 0 0 24px;
+}
+
+.mobile-accordion-body article {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.022);
+}
+
+.mobile-accordion-body article > span {
+  color: var(--accent);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mobile-accordion-body h3 {
+  margin: 12px 0 8px;
+  font-size: 1.08rem;
+}
+
+.mobile-accordion-body p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.mobile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.mobile-tags b {
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.64rem;
+}
+
+.mobile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.mobile-experience-total {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 14px 18px;
+  border: 1px solid var(--line-accent);
+  border-radius: 14px;
+  background: rgba(119, 240, 189, 0.055);
+}
+
+.mobile-experience-total strong {
+  color: var(--accent);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.8rem;
+}
+
+.mobile-experience-total span {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.mobile-summary-list {
+  display: grid;
+  gap: 10px;
+}
+
+.mobile-summary-list div {
+  display: grid;
+  gap: 3px;
+  padding: 15px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.022);
+}
+
+.mobile-summary-list strong {
+  color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mobile-summary-list span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.mobile-formation-highlight {
+  display: grid;
+  gap: 5px;
+  padding: 18px;
+  border: 1px solid var(--line-accent);
+  border-radius: 14px;
+  background:
+    linear-gradient(135deg, rgba(119, 240, 189, 0.09), transparent 65%),
+    rgba(255, 255, 255, 0.022);
+}
+
+.mobile-formation-highlight span {
+  color: var(--accent);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mobile-formation-highlight strong {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.08rem;
+}
+
+.mobile-formation-highlight p {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.mobile-contact {
+  padding: 0 0 26px;
+}
+
+.mobile-contact p {
+  margin-bottom: 4px;
+}
+
+.mobile-contact .button {
+  width: 100%;
+}
+
+.mobile-contact small {
+  color: var(--muted);
+  font-size: 0.68rem;
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1350,6 +1610,14 @@ footer p {
     display: none;
   }
 
+  .desktop-nav-link {
+    display: none;
+  }
+
+  .mobile-nav-link {
+    display: block;
+  }
+
   .hero,
   .section {
     padding-right: 18px;
@@ -1357,16 +1625,40 @@ footer p {
   }
 
   .hero {
-    padding-top: 120px;
+    min-height: auto;
+    padding-top: 105px;
+    padding-bottom: 42px;
+  }
+
+  .hero-grid {
+    gap: 0;
   }
 
   h1 {
-    font-size: clamp(3.1rem, 15vw, 4.8rem);
+    font-size: clamp(1.85rem, 8vw, 2.1rem);
+  }
+
+  h1 em {
+    font-size: 0.72em;
+  }
+
+  .hero-lead {
+    margin-top: 18px;
+    font-size: 0.94rem;
+  }
+
+  .hero-actions {
+    margin-top: 24px;
+  }
+
+  .hero-actions .button {
+    width: 100%;
   }
 
   .hero-proof {
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
+    margin-top: 28px;
   }
 
   .formation-section {
@@ -1383,7 +1675,7 @@ footer p {
   }
 
   .hero-visual {
-    min-height: 520px;
+    display: none;
   }
 
   .profile-frame {
@@ -1410,6 +1702,17 @@ footer p {
 
   .hero-scroll {
     display: none;
+  }
+
+  .statement,
+  main > .section,
+  main > .contact-section {
+    display: none;
+  }
+
+  .mobile-layout {
+    display: block;
+    padding: 72px 18px 74px;
   }
 
   .statement-inner {
@@ -1505,9 +1808,13 @@ footer p {
     flex-direction: column;
   }
 
-  .whatsapp-button {
+  .floating-actions {
     right: 18px;
     bottom: 18px;
+    gap: 10px;
+  }
+
+  .floating-button {
     width: 54px;
     height: 54px;
   }
