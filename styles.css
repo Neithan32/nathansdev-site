@@ -436,6 +436,34 @@ footer a:focus-visible {
   color: var(--accent);
 }
 
+.whatsapp-button {
+  position: fixed;
+  z-index: 90;
+  right: 24px;
+  bottom: 24px;
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.34);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-button:hover,
+.whatsapp-button:focus-visible {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 14px 38px rgba(37, 211, 102, 0.48);
+}
+
+.whatsapp-button svg {
+  width: 34px;
+  height: 34px;
+  fill: #fff;
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(18px);
@@ -576,5 +604,12 @@ footer a:focus-visible {
     align-items: flex-start;
     flex-direction: column;
     gap: 12px;
+  }
+
+  .whatsapp-button {
+    right: 18px;
+    bottom: 18px;
+    width: 54px;
+    height: 54px;
   }
 }
