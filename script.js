@@ -29,6 +29,33 @@ menuButton.addEventListener("click", () => {
 
 navLinks.forEach((link) => link.addEventListener("click", closeMenu));
 
+const contactAction = document.querySelector("[data-contact-action]");
+const solutionsAction = document.querySelector("[data-solutions-action]");
+
+contactAction.addEventListener("click", (event) => {
+  if (window.matchMedia("(max-width: 560px)").matches) {
+    event.preventDefault();
+    const contactDetails = document.querySelector("#mobile-contato details");
+    contactDetails.open = true;
+    document.querySelector("#mobile-contato").scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }
+});
+
+solutionsAction.addEventListener("click", (event) => {
+  if (window.matchMedia("(max-width: 560px)").matches) {
+    event.preventDefault();
+    const solutionsDetails = document.querySelector("#mobile-solucoes details");
+    solutionsDetails.open = true;
+    document.querySelector("#mobile-solucoes").scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }
+});
+
 window.addEventListener("scroll", updateHeader, { passive: true });
 updateHeader();
 

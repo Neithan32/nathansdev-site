@@ -112,7 +112,8 @@ a {
 }
 
 .mobile-nav-link,
-.mobile-layout {
+.mobile-layout,
+.mobile-profile {
   display: none;
 }
 
@@ -1608,6 +1609,48 @@ footer p {
 
   .brand-name {
     display: none;
+  }
+
+  .mobile-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 22px;
+  }
+
+  .mobile-profile img {
+    width: 58px;
+    height: 58px;
+    flex: 0 0 auto;
+    border: 1px solid var(--line-accent);
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 50%;
+  }
+
+  .mobile-profile div {
+    display: grid;
+    gap: 3px;
+  }
+
+  .mobile-profile strong {
+    font-size: 0.82rem;
+  }
+
+  .mobile-profile span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--muted);
+    font-size: 0.68rem;
+  }
+
+  .mobile-profile i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px rgba(119, 240, 189, 0.12);
   }
 
   .desktop-nav-link {
