@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1040" viewBox="0 0 820 520" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" role="img" aria-labelledby="title desc">
+  <title id="title">Exemplo de chatbot com IA</title>
+  <desc id="desc">Mockup de uma conversa no WhatsApp com assistente de IA.</desc>
+  <rect width="820" height="520" rx="28" fill="#07111f"/>
+  <rect x="36" y="34" width="748" height="452" rx="18" fill="#102136"/>
+  <rect x="36" y="34" width="748" height="66" rx="18" fill="#075e54"/>
+  <rect x="36" y="82" width="748" height="18" fill="#075e54"/>
+  <circle cx="82" cy="67" r="22" fill="#77f0bd"/>
+  <text x="70" y="74" fill="#041711" font-family="Arial,sans-serif" font-size="15" font-weight="700">IA</text>
+  <text x="116" y="64" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Assistente Nathan</text>
+  <text x="116" y="84" fill="#d7f8e9" font-family="Arial,sans-serif" font-size="12">online</text>
+  <rect x="62" y="120" width="696" height="340" rx="14" fill="#e8ded2"/>
+  <g>
+    <rect x="86" y="152" width="330" height="74" rx="14" fill="#fff"/>
+    <text x="108" y="181" fill="#102136" font-family="Arial,sans-serif" font-size="14">Olá! Posso ajudar com uma dúvida</text>
+    <text x="108" y="205" fill="#102136" font-family="Arial,sans-serif" font-size="14">sobre o processo ou solicitar uma análise?</text>
+  </g>
+  <g>
+    <rect x="376" y="248" width="350" height="64" rx="14" fill="#d7f8e9"/>
+    <text x="398" y="276" fill="#102136" font-family="Arial,sans-serif" font-size="14">Quero entender como posso automatizar</text>
+    <text x="398" y="300" fill="#102136" font-family="Arial,sans-serif" font-size="14">uma rotina repetitiva.</text>
+  </g>
+  <g>
+    <rect x="86" y="334" width="410" height="92" rx="14" fill="#fff"/>
+    <text x="108" y="365" fill="#102136" font-family="Arial,sans-serif" font-size="14">Claro. Conte qual tarefa é repetitiva,</text>
+    <text x="108" y="389" fill="#102136" font-family="Arial,sans-serif" font-size="14">com que frequência acontece e quais</text>
+    <text x="108" y="413" fill="#102136" font-family="Arial,sans-serif" font-size="14">sistemas estão envolvidos.</text>
+  </g>
+  <rect x="62" y="428" width="696" height="50" rx="14" fill="#fff"/>
+  <text x="88" y="459" fill="#74838a" font-family="Arial,sans-serif" font-size="14">Digite uma mensagem...</text>
+  <circle cx="716" cy="453" r="18" fill="#25d366"/>
+  <path d="M708 453L715 460L725 446" fill="none" stroke="#fff" stroke-width="3"/>
+</svg>

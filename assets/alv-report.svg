@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1040" viewBox="0 0 820 520" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" role="img" aria-labelledby="title desc">
+  <title id="title">Exemplo de relatório ALV SAP</title>
+  <desc id="desc">Mockup de uma tabela SAP com pedidos comerciais e filtros.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102136"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="520" rx="28" fill="url(#bg)"/>
+  <rect x="36" y="34" width="748" height="452" rx="18" fill="#f4f8f7"/>
+  <rect x="36" y="34" width="748" height="52" rx="18" fill="#0a66c2"/>
+  <rect x="36" y="68" width="748" height="18" fill="#0a66c2"/>
+  <circle cx="67" cy="60" r="7" fill="#77f0bd"/>
+  <text x="88" y="66" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Relatório de pedidos comerciais</text>
+  <rect x="62" y="108" width="696" height="58" rx="10" fill="#e7eeec"/>
+  <text x="82" y="132" fill="#52636a" font-family="Arial,sans-serif" font-size="12" font-weight="700">PERÍODO</text>
+  <text x="82" y="153" fill="#102136" font-family="Arial,sans-serif" font-size="15">01.11.2026 — 30.11.2026</text>
+  <text x="322" y="132" fill="#52636a" font-family="Arial,sans-serif" font-size="12" font-weight="700">STATUS</text>
+  <text x="322" y="153" fill="#102136" font-family="Arial,sans-serif" font-size="15">Todos</text>
+  <rect x="600" y="124" width="126" height="30" rx="8" fill="#0a66c2"/>
+  <text x="635" y="144" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">Executar</text>
+  <rect x="62" y="188" width="696" height="244" rx="10" fill="#fff" stroke="#cad8d5"/>
+  <rect x="62" y="188" width="696" height="38" rx="10" fill="#dce7e5"/>
+  <rect x="62" y="215" width="696" height="11" fill="#dce7e5"/>
+  <g fill="#52636a" font-family="Arial,sans-serif" font-size="12" font-weight="700">
+    <text x="78" y="212">PEDIDO</text><text x="180" y="212">CLIENTE</text><text x="355" y="212">DATA</text><text x="470" y="212">VALOR</text><text x="595" y="212">STATUS</text>
+  </g>
+  <g fill="#102136" font-family="Arial,sans-serif" font-size="13">
+    <text x="78" y="257">00012345</text><text x="180" y="257">Comércio Alfa</text><text x="355" y="257">12.11.2026</text><text x="470" y="257">R$ 48.920</text>
+    <text x="78" y="302">00012346</text><text x="180" y="302">Industria Beta</text><text x="355" y="302">13.11.2026</text><text x="470" y="302">R$ 19.480</text>
+    <text x="78" y="347">00012347</text><text x="180" y="347">Distribuidora Gama</text><text x="355" y="347">14.11.2026</text><text x="470" y="347">R$ 77.210</text>
+    <text x="78" y="392">00012348</text><text x="180" y="392">Grupo Delta</text><text x="355" y="392">15.11.2026</text><text x="470" y="392">R$ 31.050</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="11" font-weight="700">
+    <rect x="595" y="240" width="88" height="24" rx="12" fill="#d7f8e9"/><text x="611" y="257" fill="#087d56">Faturado</text>
+    <rect x="595" y="285" width="88" height="24" rx="12" fill="#fff0c7"/><text x="612" y="302" fill="#8a6200">Em entrega</text>
+    <rect x="595" y="330" width="88" height="24" rx="12" fill="#d7f8e9"/><text x="611" y="347" fill="#087d56">Faturado</text>
+    <rect x="595" y="375" width="88" height="24" rx="12" fill="#e1e8ff"/><text x="612" y="392" fill="#3659a8">Em análise</text>
+  </g>
+  <g stroke="#d8e2df">
+    <line x1="62" y1="280" x2="758" y2="280"/><line x1="62" y1="325" x2="758" y2="325"/><line x1="62" y1="370" x2="758" y2="370"/>
+  </g>
+</svg>

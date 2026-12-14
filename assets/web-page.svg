@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1040" viewBox="0 0 820 520" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" role="img" aria-labelledby="title desc">
+  <title id="title">Exemplo de página web responsiva</title>
+  <desc id="desc">Mockup de uma página profissional com versão desktop e mobile.</desc>
+  <rect width="820" height="520" rx="28" fill="#07111f"/>
+  <rect x="36" y="34" width="540" height="452" rx="18" fill="#102136"/>
+  <rect x="55" y="54" width="502" height="34" rx="10" fill="#142940"/>
+  <circle cx="78" cy="71" r="6" fill="#77f0bd"/>
+  <rect x="103" y="67" width="90" height="8" rx="4" fill="#9bb0b8"/>
+  <rect x="424" y="67" width="38" height="8" rx="4" fill="#9bb0b8"/>
+  <rect x="472" y="67" width="38" height="8" rx="4" fill="#9bb0b8"/>
+  <text x="76" y="132" fill="#77f0bd" font-family="Arial,sans-serif" font-size="11" font-weight="700">CONSULTORIA DIGITAL</text>
+  <text x="76" y="174" fill="#eff8f5" font-family="Arial,sans-serif" font-size="28" font-weight="700">Soluções que</text>
+  <text x="76" y="210" fill="#eff8f5" font-family="Arial,sans-serif" font-size="28" font-weight="700">transformam processos</text>
+  <rect x="76" y="236" width="290" height="10" rx="5" fill="#9bb0b8"/>
+  <rect x="76" y="254" width="240" height="10" rx="5" fill="#9bb0b8"/>
+  <rect x="76" y="290" width="130" height="38" rx="10" fill="#77f0bd"/>
+  <text x="105" y="314" fill="#041711" font-family="Arial,sans-serif" font-size="12" font-weight="700">Conversar</text>
+  <rect x="76" y="354" width="150" height="88" rx="12" fill="#142940"/>
+  <rect x="238" y="354" width="150" height="88" rx="12" fill="#142940"/>
+  <rect x="400" y="354" width="150" height="88" rx="12" fill="#142940"/>
+  <text x="94" y="382" fill="#77f0bd" font-family="Arial,sans-serif" font-size="12" font-weight="700">SAP</text>
+  <text x="256" y="382" fill="#77f0bd" font-family="Arial,sans-serif" font-size="12" font-weight="700">BTP</text>
+  <text x="418" y="382" fill="#77f0bd" font-family="Arial,sans-serif" font-size="12" font-weight="700">IA</text>
+  <rect x="608" y="66" width="176" height="420" rx="26" fill="#102136" stroke="#77f0bd"/>
+  <rect x="654" y="78" width="84" height="8" rx="4" fill="#9bb0b8"/>
+  <circle cx="696" cy="120" r="28" fill="#77f0bd"/>
+  <text x="676" y="128" fill="#041711" font-family="Arial,sans-serif" font-size="22" font-weight="700">NS</text>
+  <rect x="635" y="174" width="122" height="14" rx="7" fill="#eff8f5"/>
+  <rect x="635" y="198" width="98" height="8" rx="4" fill="#77f0bd"/>
+  <rect x="635" y="234" width="122" height="54" rx="10" fill="#142940"/>
+  <rect x="635" y="300" width="122" height="54" rx="10" fill="#142940"/>
+  <rect x="635" y="366" width="122" height="54" rx="10" fill="#142940"/>
+  <rect x="635" y="438" width="122" height="28" rx="8" fill="#77f0bd"/>
+</svg>
