@@ -3709,3 +3709,52 @@ a:focus-visible, button:focus-visible {
   .site-nav a:focus-visible,
   .site-nav a.active { color: #18c8f4; }
 }
+
+
+/* Project cards — prevent legacy light hover styles from overriding dark theme */
+.projects-grid .project-card,
+.projects-grid .project-card.featured,
+.projects-grid .project-card:hover,
+.projects-grid .project-card.featured:hover,
+.projects-grid .project-card:focus-within {
+  color: #e8f1fb;
+  border-color: rgba(145, 180, 215, .20);
+  background:
+    linear-gradient(145deg, rgba(24, 200, 244, .065), transparent 58%),
+    #111c2e;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .24);
+}
+
+.projects-grid .project-card:hover,
+.projects-grid .project-card.featured:hover,
+.projects-grid .project-card:focus-within {
+  border-color: rgba(24, 200, 244, .48);
+  background:
+    linear-gradient(145deg, rgba(24, 200, 244, .11), transparent 62%),
+    #14243a;
+  box-shadow: 0 22px 58px rgba(0, 0, 0, .32), 0 0 0 1px rgba(24, 200, 244, .08);
+}
+
+.projects-grid .project-card h3,
+.projects-grid .project-card:hover h3,
+.projects-grid .project-card strong {
+  color: #e8f1fb;
+}
+
+.projects-grid .project-card p,
+.projects-grid .project-card:hover p,
+.projects-grid .project-card .project-note {
+  color: #aabbd0;
+}
+
+.projects-grid .project-card .project-top,
+.projects-grid .project-card .project-index,
+.projects-grid .project-card .project-link {
+  color: #18c8f4;
+}
+
+.projects-grid .project-card .project-tech span {
+  border-color: rgba(145, 180, 215, .18);
+  background: rgba(8, 13, 24, .48);
+  color: #b9c9da;
+}
